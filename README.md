@@ -21,3 +21,5 @@
 ### 📂 Мои текущие проекты
 1. - [Игра "Угадай число" на Python](https://github.com/Forevrr/guess-the-number)
 2. - [Крутой калькулятор на Python](https://github.com/Forevrr/python-calculator)
+3. - [Secure Pass Gen (Генератор паролей)](https://github.com/Forevrr/secure-pass-gen)
+     
