@@ -19,4 +19,5 @@
 ---
 
 ### 📂 Мои текущие проекты
-- [Игра "Угадай число" на Python](https://github.com/Forevrr/guess-the-number)
+1. - [Игра "Угадай число" на Python](https://github.com/Forevrr/guess-the-number)
+2. - [Крутой калькулятор на Python](https://github.com/Forevrr/python-calculator)
